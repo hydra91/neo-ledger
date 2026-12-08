@@ -1,0 +1,19 @@
+{
+  "name": "NEO LEDGER - Hutang & Piutang",
+  "short_name": "NEO LEDGER",
+  "description": "Aplikasi pencatat hutang piutang futuristik dengan Cloud Sync Google",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050614",
+  "theme_color": "#050614",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
