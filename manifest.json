@@ -1,6 +1,6 @@
 {
-  "name": "NEO LEDGER - Hutang & Piutang",
-  "short_name": "NEO LEDGER",
+  "name": "NeoBonKu - Hutang & Piutang",
+  "short_name": "NeoBonKu",
   "description": "Aplikasi pencatat hutang piutang futuristik dengan Cloud Sync Google",
   "start_url": "./index.html",
   "scope": "./",
