@@ -28,10 +28,10 @@ body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:v
 #sp{position:fixed;inset:0;z-index:900;background:radial-gradient(circle at 50% 35%,#1a1045 0%,#050614 70%);display:grid;place-items:center;transition:opacity .45s ease,visibility .45s}
 #sp.off{opacity:0;visibility:hidden;pointer-events:none}
 .sp-box{text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
-.sp-ring{width:104px;height:104px;border-radius:30px;padding:3px;background:conic-gradient(from 0deg,var(--c),var(--p),var(--pk),var(--gd),var(--c));animation:spin 3s linear infinite;box-shadow:0 0 38px rgba(0,245,212,.45)}
-.sp-ico{width:100%;height:100%;border-radius:27px;background:#080b22;display:grid;place-items:center;font-size:2.6rem;animation:spinR 3s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes spinR{to{transform:rotate(-360deg)}}
+.sp-ring{width:110px;height:110px;border-radius:30px;padding:3px;background:linear-gradient(135deg,var(--c),var(--p),var(--pk),var(--gd));animation:spFloat 1.8s ease-in-out infinite alternate;box-shadow:0 0 38px rgba(0,245,212,.45)}
+.sp-ico{width:100%;height:100%;border-radius:27px;background:#080b22;overflow:hidden;display:grid;place-items:center}
+.sp-ico img{width:100%;height:100%;object-fit:cover;display:block}
+@keyframes spFloat{0%{transform:translateY(0) scale(1);box-shadow:0 0 28px rgba(0,245,212,.4)}100%{transform:translateY(-6px) scale(1.03);box-shadow:0 0 46px rgba(241,91,181,.55)}}
 .sp-ttl{font-size:1.55rem;font-weight:900;letter-spacing:3px;background:linear-gradient(90deg,#fff,var(--c),var(--pk),var(--gd));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
 .sp-sub{font-size:.74rem;color:var(--m);letter-spacing:1.4px;text-transform:uppercase}
 .sp-bar{width:190px;height:6px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden;margin-top:4px}
@@ -52,7 +52,8 @@ body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:v
 .wrap{max-width:920px;margin:0 auto;padding:16px}
 .top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:16px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px}
-.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--c),var(--p),var(--pk));display:grid;place-items:center;font-weight:900;color:#050614;font-size:1.2rem;box-shadow:0 0 20px rgba(0,245,212,.45)}
+.logo{width:42px;height:42px;border-radius:13px;padding:2px;overflow:hidden;background:linear-gradient(135deg,var(--c),var(--p),var(--pk));display:grid;place-items:center;box-shadow:0 0 20px rgba(0,245,212,.45)}
+.logo img{width:100%;height:100%;border-radius:11px;object-fit:cover;display:block}
 .brand h1{font-size:1.18rem;letter-spacing:1.4px;font-weight:900;background:linear-gradient(90deg,#fff,var(--c),var(--pk),var(--gd));background-size:200%;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:sh 5s linear infinite}
 @keyframes sh{to{background-position:200%}}
 .brand p{font-size:.71rem;color:var(--m);display:flex;align-items:center;gap:6px}
@@ -173,7 +174,7 @@ body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:v
 <!-- SPLASH SCREEN -->
 <div id="sp">
   <div class="sp-box">
-    <div class="sp-ring"><div class="sp-ico">⚡</div></div>
+    <div class="sp-ring"><div class="sp-ico"><img src="./icon.png" alt="NeoBonKu"></div></div>
     <div class="sp-ttl">NeoBonKu</div>
     <div class="sp-sub">Cloud Edition • Auto Sync</div>
     <div class="sp-bar"><div class="sp-fil"></div></div>
@@ -206,7 +207,7 @@ body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:v
 <div class="wrap">
   <header class="top">
     <div class="brand">
-      <div class="logo">⚡</div>
+      <div class="logo"><img src="./icon.png" alt="NeoBonKu"></div>
       <div><h1>NeoBonKu</h1><p><span class="dot" id="syncDot"></span> <span id="syncLbl">Mode Lokal (Belum Login)</span></p></div>
     </div>
     <div class="acts">
@@ -221,7 +222,7 @@ body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:v
 
   <section class="hero"><div class="hin">
     <div>
-      <div class="nlbl">⚡ Posisi Keuangan Bersih</div>
+      <div class="nlbl">📘 Posisi Keuangan Bersih</div>
       <div class="nval" id="net">Rp 0</div>
       <div class="nsub" id="nsub">Memuat data...</div>
       <div class="mets">
@@ -247,7 +248,7 @@ body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:v
   </div></section>
 
   <section class="rib">
-    <div class="mc"><div class="mi">⚡</div><div><b id="sa">0</b><span>Transaksi Aktif</span></div></div>
+    <div class="mc"><div class="mi">📒</div><div><b id="sa">0</b><span>Transaksi Aktif</span></div></div>
     <div class="mc"><div class="mi">🚨</div><div><b id="so">0</b><span>Jatuh Tempo</span></div></div>
     <div class="mc"><div class="mi">🏆</div><div><b id="sd">0</b><span>Sudah Lunas</span></div></div>
   </section>
@@ -297,7 +298,7 @@ body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:v
 
 <!-- MODAL BAYAR / TAMBAH NOMINAL -->
 <div class="mod" id="mPay"><div class="mbox">
-  <div class="mhd"><h3>⚡ KELOLA NOMINAL & RIWAYAT</h3><button class="xb" onclick="cls('mPay')">✕</button></div>
+  <div class="mhd"><h3>📒 KELOLA NOMINAL & RIWAYAT</h3><button class="xb" onclick="cls('mPay')">✕</button></div>
   <div id="pInfo" style="margin-bottom:12px;padding:10px;border-radius:12px;background:rgba(255,255,255,.06);font-size:.84rem"></div>
   <div class="sw">
     <div class="so sp" id="tbPay" onclick="setPM('pay')">💳 BAYAR / CICIL</div>
